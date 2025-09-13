@@ -1,0 +1,9 @@
+import React from "react";
+import { Navigate } from "react-router-dom";
+// This is a demo: In a real app, fetch user/role from Auth Context/Redux
+const mockRole = localStorage.getItem("role") || "student";
+const ProtectedRoute = ({ children, role }) => {
+  if (mockRole !== role) return <Navigate to="/" />;
+  return children;
+};
+export default ProtectedRoute;

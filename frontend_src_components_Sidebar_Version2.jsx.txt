@@ -1,0 +1,23 @@
+import React from "react";
+const Sidebar = () => (
+  <aside style={{
+    background: "#b22234",
+    color: "#fff",
+    width: "180px",
+    height: "100vh",
+    position: "fixed",
+    top: 0,
+    left: 0,
+    padding: "2rem 1rem"
+  }}>
+    <div style={{ marginBottom: "1rem" }}>Dashboards</div>
+    <ul style={{ listStyle: "none", padding: 0 }}>
+      <li><a href="/principal" style={{ color: "#fff" }}>Principal</a></li>
+      <li><a href="/student" style={{ color: "#fff" }}>Student</a></li>
+      <li><a href="/teacher" style={{ color: "#fff" }}>Teacher</a></li>
+      <li><a href="/parent" style={{ color: "#fff" }}>Parent</a></li>
+      <li><a href="/gateman" style={{ color: "#fff" }}>Gateman</a></li>
+    </ul>
+  </aside>
+);
+export default Sidebar;

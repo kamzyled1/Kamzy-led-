@@ -1,0 +1,10 @@
+import React from "react";
+function StudentDashboard() {
+  return (
+    <div style={{ marginLeft: "200px", padding: "2rem" }}>
+      <h1 style={{ color: "#800000" }}>Student Dashboard</h1>
+      <p>Welcome! Here are your courses, grades, and notifications.</p>
+    </div>
+  );
+}
+export default StudentDashboard;

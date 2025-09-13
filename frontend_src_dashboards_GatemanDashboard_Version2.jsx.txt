@@ -1,0 +1,10 @@
+import React from "react";
+function GatemanDashboard() {
+  return (
+    <div style={{ marginLeft: "200px", padding: "2rem" }}>
+      <h1 style={{ color: "#800000" }}>Gateman Dashboard</h1>
+      <p>Welcome! Manage school entry and security logs.</p>
+    </div>
+  );
+}
+export default GatemanDashboard;
